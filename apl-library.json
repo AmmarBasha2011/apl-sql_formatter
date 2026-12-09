@@ -1,20 +1,20 @@
 {
-  "name": "sql_formatter",
-  "package": "sql-formatter",
-  "version": "1.0.0",
-  "title": "مكتبة sql_formatter — مكتبة sql_formatter للغة APL للغة APL",
-  "description": "مكتبة sql_formatter للغة APL. كلمات عربية للغة APL تلف حزمة sql_formatter.",
-  "entry": "sql_formatter_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sql-formatter"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sql_formatter"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sql_formatter"
+ "name": "sql_formatter",
+ "package": "sql-formatter",
+ "version": "1.0.0",
+ "title": "مكتبة sql_formatter للغة APL",
+ "description": "مكتبة sql_formatter للغة APL. كلمات عربية للغة APL تلف حزمة sql_formatter.",
+ "entry": "sql_formatter_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sql-formatter"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sql_formatter"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sql_formatter"
 }
