@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة sql_formatter للغة APL
 
 مكتبة sql_formatter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sql_formatter`.
